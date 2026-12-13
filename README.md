@@ -8,7 +8,7 @@ Python Web Directory Scanner (pwds) is a multithreaded, recursive web directory 
 - **Rich Output**: Uses the `rich` library to deliver a clean, visually appealing terminal user interface.
 
 ## Demo
-![Demo](img/output4.png)
+![Demo](img/pwds_0_4.png)
 
 ## Usage
 ```bash
