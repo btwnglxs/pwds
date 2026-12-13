@@ -18,7 +18,7 @@ python pwds.py --target 192.168.0.1 --wordlist wordlist.txt [optional flags]
 Examples:
 ```bash
 python pwds.py --target 192.168.0.1 --wordlist wordlist.txt
-python pwds.py --target example.com --wordlist wordlist.txt --depth 8 --match-codes 200,301,500
+python pwds.py --target example.com --wordlist wordlist.txt --match-codes 301,500 -rt 10 -H BUG-BOUNTY:12345QWERT
 ```
 
 ## Options & Flags
@@ -33,6 +33,7 @@ python pwds.py --target example.com --wordlist wordlist.txt --depth 8 --match-co
 --user-agent    Sets a custom User-Agent header for requests
 --proxy         Routes all traffic through the specified proxy URL
 --header        Adds a custom HTTP header (Format: "Name: Value") to every request
+--rate-limit    Scan rate limit (requests per second)
 ```
 
 ## Installation & Setup
