@@ -25,7 +25,6 @@ python pwds.py --target example.com --wordlist wordlist.txt --match-codes 301,50
 ```text
 --target        Target host or IP address to scan (e.g., 192.168.0.1)
 --wordlist      Path to the wordlist file (e.g., wordlist.txt)
---threads       Number of concurrent scanning threads (default: 40, max: 100)
 --depth         Maximum recursion depth (default: 2)
 --match-codes   Comma-separated list of HTTP status codes to match (default: 200,301,302,401,403)
 --extensions    Comma-separated list of extensions to append, e.g., .zip,.bak,.gz,.tar.gz
@@ -50,5 +49,7 @@ pip install -r requirements.txt
 python pwds.py -t 192.168.0.1 -w wordlist.txt
 ```
 
-> [!IMPORTANT]
-> This project is developed strictly for educational and research purposes. The author assumes no liability for any misuse, unauthorized testing, or damage caused by this software.
+# Disclaimer
+This web directory scanner was created strictly for educational purposes, research, CTF challenges, and authorized content discovery (such as approved penetration tests and bug bounty programs). It must only be run against targets for which you have explicit, prior written permission from the owner, and within the defined program scope and rate limits.
+Unauthorized scanning or enumeration of computer systems and web applications may violate applicable laws and platform policies. The user assumes full responsibility for complying with all local, state, national, and international laws, as well as configuring flags like `--rate-limit` responsibly to avoid unintended load or service disruption.
+This software is provided "as is", without warranty of any kind, under the terms of the MIT License. The author assumes no liability and is not responsible for any misuse, unauthorized testing, service disruption, or damage caused by this tool.
